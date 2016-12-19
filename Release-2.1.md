@@ -1,7 +1,9 @@
 #Details regarding the 2.1 release.
 
 ## Status
-The 2.1 release is planned for January - February 2017
+* The 2.1 release is planned for January - February 2017
+* An issues has been created to announce this upcoming release [#225](https://github.com/cisco/libsrtp/issues/225)
+* A [Version 2.1.0](https://github.com/cisco/libsrtp/milestone/3) milestone has been created to track issues and bugs for this release.
 
 ## Goals
 * wrap up outstanding issues
