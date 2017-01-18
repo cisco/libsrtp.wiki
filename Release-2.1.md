@@ -16,3 +16,4 @@
 * update README & CHANGES
 * find how to deal with security issues, including how to be notified before making them public (this seams to be a general concern on git hub) 
 * document support for OpenSSL 1.1.0
+* update sourceforge links to point to git hub, document download links for stable releases of version 1.x.x and 2.1.x
