@@ -27,8 +27,20 @@ There is only one active branch/version and that is the master branch. Code comm
 ### Merging Code
 ...
 ### Release Process
-...
- 
+#### Tagging Release
+The commit that is meant to be used for the release should be tag with vX.Y.Z, afterwards the major and minor release tags should be updated.  
+The release tag can either be creating using GitHub's release feature or on the command line with:
+```
+git tag v2.1.3
+git push origin tag v2.1.3
+```
+The major and minor release tags can be update from the command line with:
+```
+git tag v2 v2.1.3 -f
+git push origin tag v2 -f
+git tag v2.1 v2.1.3 -f
+git push origin tag v2.1 -f
+``` 
 
 ## Active Branches
 The Following branches are "actively" maintained by libsrtp project.
