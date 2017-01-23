@@ -5,6 +5,20 @@ This wiki aims at documenting and defining the development process and status of
 The current released version of libsrtp is 2.0.0, the next planned release is 2.1.0, see the [2.1 release page](Release-2.1) for more info.
 The 1.5 version of libsrtp is effectively frozen with only major security fixes or bugs going in to the 1_5_x_throttle. The expectation is for users of libsrtp to move to the most recent 2.x release.    
 
+## Releases
+For details regarding what is included in each release see the CHANGES file in the libsrtp repo.  
+The following links can be used to download latest stable release.
+
+### Version 2.0
+* [Latest v2.0.0](https://github.com/cisco/libsrtp/archive/v2.0.0.tar.gz)
+* [Latest v2.0](https://github.com/cisco/libsrtp/archive/v2.1.tar.gz)
+* [Latest v2](https://github.com/cisco/libsrtp/archive/v2.tar.gz)
+
+### Version 1.5
+* [Latest v1.5.4](https://github.com/cisco/libsrtp/archive/v1.5.4.tar.gz)
+* [Latest v1.5](https://github.com/cisco/libsrtp/archive/v1.5.tar.gz)
+* [Latest v1](https://github.com/cisco/libsrtp/archive/v1.tar.gz)
+
 ## Development
 This provides a brief overview of the development process for the LibSrtp Project.
 There is only one active branch/version and that is the master branch. Code committed to the master branch will be used in the next major/minor release, at which point the focus of the will shift to the next release.
@@ -15,15 +29,6 @@ There is only one active branch/version and that is the master branch. Code comm
 ### Release Process
 ...
  
-## Current Releases
-* For details regarding what is included in each release see the CHANGES file in the libsrtp repo.
-* The next planned release will be 2.1, for details on this release including schedule and content see the [2.1 release page](Release-2.1).
-
-### Version 2.0
-* current release is 2.0.0
-
-### Version 1.5
-* current release is 1.5.5
 
 ## Active Branches
 The Following branches are "actively" maintained by libsrtp project.
