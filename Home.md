@@ -22,6 +22,13 @@ The following links can be used to download latest stable release.
 ## Development
 This provides a brief overview of the development process for the LibSrtp Project.
 There is only one active branch/version and that is the master branch. Code committed to the master branch will be used in the next major/minor release, at which point the focus of the will shift to the next release.
+
+### Mailing lists
+There are two libSRTP mailing list.
+* libsrtp@lists.packetizer.com for general news / announcements / discussions. This is an open list, see 
+https://lists.packetizer.com/mailman/listinfo/libsrtp  for singing up.
+* libsrtp-security@lists.packetizer.com for disclosing security issues to the libsrtp maintenance team. This is a closed list but anyone can send to it. 
+
 ### Submitting Code
 ...
 ### Merging Code
