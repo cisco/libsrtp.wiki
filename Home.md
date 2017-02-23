@@ -1,5 +1,7 @@
 #Welcome to the LibSrtp Project Wiki!
-This wiki aims at documenting and defining the development process and status of the LibSrtp Project, it is not a documentation of the API or behavior of the LibSrtp library.
+This wiki aims at documenting and defining the development process and status of the LibSrtp Project
+
+Up to date documentation for the libSRPT library is available either in [README.md](../blob/master/README.md) or as html, including API documentation, in the [doc/html](http://htmlpreview.github.io/?https://github.com/cisco/libsrtp/blob/master/doc/html/index.html) folder.
 
 ## Status
 The current released version of libsrtp is 2.0.0, the next planned release is 2.1.0, see the [2.1 release page](Release-2.1) for more info.
