@@ -1,7 +1,7 @@
 #Welcome to the LibSrtp Project Wiki!
 This wiki aims at documenting and defining the development process and status of the LibSrtp Project
 
-Up to date documentation for the libSRPT library is available either in [README.md](../blob/master/README.md) or as html, including API documentation, in the [doc/html](http://htmlpreview.github.io/?https://github.com/cisco/libsrtp/blob/master/doc/html/index.html) folder.
+Uptodate documentation for the libSRPT library is available either in [README.md](../blob/master/README.md) or a html version, including API documentation, can be generated in the [doc/html](http://htmlpreview.github.io/?https://github.com/cisco/libsrtp/blob/master_generated_doc/doc/html/index.html) folder with `make libsrtp2doc`.
 
 ## Status
 The current released version of libsrtp is 2.0.0, the next planned release is 2.1.0, see the [2.1 release page](Release-2.1) for more info.
@@ -55,6 +55,8 @@ git push origin tag v2.1 -f
 The Following branches are "actively" maintained by libsrtp project.
 ### master
 Master branch for all development and security/bug fixes.
+### master_generated_doc
+Used for hosting most uptodate documentation.
 ### 2_0_0_ekt_dev
 Development of EKT support based of version 2.0 This is on going work and will be merged in to master when complete.
 ### 2_0_x_throttle
