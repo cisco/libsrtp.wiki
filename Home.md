@@ -11,9 +11,9 @@ The 1.5 version of libsrtp is effectively frozen with only major security fixes 
 For details regarding what is included in each release see the CHANGES file in the libsrtp repo.  
 The following links can be used to download latest stable release.
 
-### Version 2.0
-* [Latest v2.0.0](https://github.com/cisco/libsrtp/archive/v2.0.0.tar.gz)
-* [Latest v2.0](https://github.com/cisco/libsrtp/archive/v2.1.tar.gz)
+### Version 2.1
+* [Latest v2.1.0](https://github.com/cisco/libsrtp/archive/v2.1.0.tar.gz)
+* [Latest v2.1](https://github.com/cisco/libsrtp/archive/v2.1.tar.gz)
 * [Latest v2](https://github.com/cisco/libsrtp/archive/v2.tar.gz)
 
 ### Version 1.5
