@@ -38,22 +38,18 @@ https://lists.packetizer.com/mailman/listinfo/libsrtp  for singing up.
 ### Release Process
 #### Prepare release
 #### Create release
-Edit configure.in to contain the correct release number, ie remove the -pre.
-Generate configure script with new version, 
-Commit both configure.in and generated files, this is now the release commit.
-Tag this commit with a release tag.
-Increment the version number in configure.in and append -pre
-Generate configure script with new version,
-Commit both configure.in and generated files.
-Push commits to throttle branch.
-Update release tags.
-#### Tagging Release
+1. Edit configure.in to contain the correct release number `[2.1.3]`, ie remove the `-pre`.
+2. Generate configure script with new version: `autoreconf -ivf`
+3. Commit both configure.in and generated files, this is now the release commit.
+4. Tag this commit with a release tag: `git tag v2.1.3`
+5. Increment the version number in configure.in and append  `[2.1.4-pre]`
+6. Generate configure script with new version: `autoreconf -ivf`
+7. Commit both configure.in and generated files.
+8. Push commits to throttle branch.
+9. Push release tag `git push origin tag v2.1.3`
+9. Update release tags.
+#### Release Tags
 The commit that is meant to be used for the release should be tag with vX.Y.Z, afterwards the major and minor release tags should be updated.  
-The release tag can either be creating using GitHub's release feature or on the command line with:
-```
-git tag v2.1.3
-git push origin tag v2.1.3
-```
 The major and minor release tags can be update from the command line with:
 ```
 git tag v2 v2.1.3 -f
