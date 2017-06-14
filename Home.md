@@ -1,4 +1,4 @@
-#Welcome to the LibSrtp Project Wiki!
+Welcome to the LibSrtp Project Wiki!
 This wiki aims at documenting and defining the development process and status of the LibSrtp Project
 
 Up to date documentation for the libSRPT library is available either in [README.md](../blob/master/README.md) or a html version, including API documentation, can be generated in the [doc/html](http://htmlpreview.github.io/?https://github.com/cisco/libsrtp/blob/master_generated_doc/doc/html/index.html) folder with `make libsrtp2doc`.
@@ -36,6 +36,17 @@ https://lists.packetizer.com/mailman/listinfo/libsrtp  for singing up.
 ### Merging Code
 ...
 ### Release Process
+#### Prepare release
+#### Create release
+Edit configure.in to contain the correct release number, ie remove the -pre.
+Generate configure script with new version, 
+Commit both configure.in and generated files, this is now the release commit.
+Tag this commit with a release tag.
+Increment the version number in configure.in and append -pre
+Generate configure script with new version,
+Commit both configure.in and generated files.
+Push commits to throttle branch.
+Update release tags.
 #### Tagging Release
 The commit that is meant to be used for the release should be tag with vX.Y.Z, afterwards the major and minor release tags should be updated.  
 The release tag can either be creating using GitHub's release feature or on the command line with:
