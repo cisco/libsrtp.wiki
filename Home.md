@@ -47,7 +47,8 @@ https://lists.packetizer.com/mailman/listinfo/libsrtp  for singing up.
 7. Commit both configure.in and generated files.
 8. Push commits to throttle branch.
 9. Push release tag `git push origin tag v2.1.3`
-9. Update release tags.
+10. Update release tags.
+11. Create new release in github https://github.com/cisco/libsrtp/releases/new .
 #### Release Tags
 The commit that is meant to be used for the release should be tag with vX.Y.Z, afterwards the major and minor release tags should be updated.  
 The major and minor release tags can be update from the command line with:
