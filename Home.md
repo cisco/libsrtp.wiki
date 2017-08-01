@@ -16,9 +16,9 @@ The following links can be used to download latest stable release.
 * [Latest v2.1](https://github.com/cisco/libsrtp/archive/v2.1.tar.gz)
 * [Latest v2](https://github.com/cisco/libsrtp/archive/v2.tar.gz)
 
-### Version 1.5
-* [Latest v1.5.4](https://github.com/cisco/libsrtp/archive/v1.5.4.tar.gz)
-* [Latest v1.5](https://github.com/cisco/libsrtp/archive/v1.5.tar.gz)
+### Version 1.6
+* [Latest v1.6.0](https://github.com/cisco/libsrtp/archive/v1.6.0.tar.gz)
+* [Latest v1.6](https://github.com/cisco/libsrtp/archive/v1.6.tar.gz)
 * [Latest v1](https://github.com/cisco/libsrtp/archive/v1.tar.gz)
 
 ## Development
@@ -69,6 +69,6 @@ Used for hosting most up to date generated documentation.
 Development of EKT support based of version 2.0 This is on going work and will be merged in to master when complete.
 ### 2_0_x_throttle
 Security and patch releases for version 2.0
-### 1_5_x_throttle
-Security and patch releases for version 1.5
+### 1_6_x_throttle
+Security and patch releases for version 1.6
 
