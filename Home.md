@@ -40,11 +40,11 @@ https://lists.packetizer.com/mailman/listinfo/libsrtp  for singing up.
 #### Create release
 1. Edit configure.in to contain the correct release number `[2.1.3]`, ie remove the `-pre`.
 2. Generate configure script with new version: `autoreconf -ivf`
-3. Commit both configure.in and generated files, this is now the release commit.
+3. Commit both configure.ac and generated files, this is now the release commit.
 4. Tag this commit with a release tag: `git tag v2.1.3`
 5. Increment the version number in configure.in and append  `[2.1.4-pre]`
 6. Generate configure script with new version: `autoreconf -ivf`
-7. Commit both configure.in and generated files.
+7. Commit both configure.ac and generated files.
 8. Push commits to throttle branch.
 9. Push release tag `git push origin tag v2.1.3`
 10. Update release tags.
