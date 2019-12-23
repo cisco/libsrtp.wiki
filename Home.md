@@ -39,14 +39,14 @@ https://lists.packetizer.com/mailman/listinfo/libsrtp  for singing up.
 #### Prepare release
 * Ensure that CHANGES file has been updated
 #### Create release
-1. Edit configure.ac to contain the correct release number `[2.1.3]`, ie remove the `-pre`.
+1. Edit CHANGES and configure.ac to contain the correct release number `[2.1.3]`, ie remove the `-pre`.
 2. Generate configure script with new version: `autoreconf -ivf`
-3. Commit both configure.ac and generated files, this is now the release commit.
+3. Commit both modified files, this is now the release commit.
 4. Tag this commit with a release tag: `git tag v2.1.3`
-5. Increment the version number in configure.ac and append  `[2.1.4-pre]`
+5. Increment the version number in CHNAGES and configure.ac, append `-pre`  `[2.1.4-pre]`
 6. Generate configure script with new version: `autoreconf -ivf`
 7. Increment the version number in CMakeLists.txt
-7. Commit configure.ac , CMakeLists.txt and generated files.
+7. Commit modified files.
 8. Push commits to branch.
 9. Push release tag `git push origin tag v2.1.3`
 10. Update release tags.
